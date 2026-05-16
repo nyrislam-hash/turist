@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ALA-TOO TRAVEL | Элитные путешествия по Кыргызстану</title>
+<meta content="Открой для себя небесные горы Кыргызстана. Премиальные туры на Иссык-Куль, Сон-Куль и Кель-Суу с ALA-TOO TRAVEL." name="description"/>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-primary-fixed": "#131b2e",
+                "surface-tint": "#bec6e0",
+                "background": "#101415",
+                "on-surface-variant": "#c6c6cd",
+                "primary-fixed-dim": "#bec6e0",
+                "secondary-fixed": "#c4e7ff",
+                "surface-dim": "#101415",
+                "secondary": "#7bd0ff",
+                "on-secondary-fixed-variant": "#004c69",
+                "surface-container-low": "#191c1e",
+                "on-surface": "#e0e3e5",
+                "on-secondary-fixed": "#001e2c",
+                "on-primary-fixed-variant": "#3f465c",
+                "error-container": "#93000a",
+                "surface-container-highest": "#323537",
+                "on-tertiary-fixed": "#111c2d",
+                "surface-container": "#1d2022",
+                "surface-container-high": "#272a2c",
+                "outline": "#909097",
+                "tertiary-container": "#0c1829",
+                "tertiary": "#bcc7de",
+                "inverse-surface": "#e0e3e5",
+                "on-secondary": "#00354a",
+                "on-error": "#690005",
+                "primary": "#bec6e0",
+                "tertiary-fixed-dim": "#bcc7de",
+                "outline-variant": "#45464d",
+                "surface": "#101415",
+                "on-background": "#e0e3e5",
+                "inverse-primary": "#565e74",
+                "on-error-container": "#ffdad6",
+                "error": "#ffb4ab",
+                "secondary-fixed-dim": "#7bd0ff",
+                "tertiary-fixed": "#d8e3fb",
+                "on-primary-container": "#798098",
+                "surface-bright": "#363a3b",
+                "on-tertiary-fixed-variant": "#3c475a",
+                "primary-fixed": "#dae2fd",
+                "on-primary": "#283044",
+                "secondary-container": "#00a6e0",
+                "inverse-on-surface": "#2d3133",
+                "on-secondary-container": "#00374d",
+                "primary-container": "#0f172a",
+                "surface-variant": "#323537",
+                "on-tertiary": "#263143",
+                "on-tertiary-container": "#768197",
+                "surface-container-lowest": "#0b0f10"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "base": "4px",
+                "xl": "80px",
+                "lg": "48px",
+                "margin-desktop": "64px",
+                "margin-mobile": "16px",
+                "md": "24px",
+                "sm": "16px",
+                "gutter": "24px",
+                "xs": "8px"
+            },
+            "fontFamily": {
+                "body-lg": ["Inter"],
+                "display-lg-mobile": ["Plus Jakarta Sans"],
+                "display-lg": ["Plus Jakarta Sans"],
+                "headline-md": ["Plus Jakarta Sans"],
+                "label-sm": ["Inter"],
+                "body-md": ["Inter"]
+            },
+            "fontSize": {
+                "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-surface {
+            background: rgba(29, 32, 34, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glass-surface-heavy {
+            background: rgba(16, 20, 21, 0.8);
+            backdrop-filter: blur(32px);
+            -webkit-backdrop-filter: blur(32px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(16, 20, 21, 0) 0%, rgba(16, 20, 21, 1) 100%);
+        }
+        .specular-edge {
+            box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-nav-border {
+            position: relative;
+        }
+        .active-nav-border::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #7bd0ff;
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #101415; }
+        ::-webkit-scrollbar-thumb { background: #323537; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #7bd0ff; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary selection:text-on-secondary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-[100] h-20 glass-surface-heavy specular-edge">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-full max-w-[1280px] mx-auto">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary text-headline-md" data-icon="mountain_flag">mountain_flag</span>
+<span class="font-display-lg text-headline-md tracking-tight text-on-surface uppercase">ALA-TOO TRAVEL</span>
+</div>
+<nav class="hidden md:flex items-center gap-lg">
+<a class="text-secondary font-bold active-nav-border font-label-sm text-label-sm transition-all duration-300" href="#">HOME</a>
+<a class="text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-colors duration-300" href="#destinations">DESTINATIONS</a>
+<a class="text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-colors duration-300" href="#itineraries">ITINERARIES</a>
+<a class="text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-colors duration-300" href="#contact">CONTACT</a>
+</nav>
+<div class="flex items-center gap-md">
+<button class="material-symbols-outlined p-base hover:scale-105 hover:bg-white/5 rounded-full transition-all text-secondary" data-icon="dark_mode">dark_mode</button>
+<button class="md:hidden material-symbols-outlined text-secondary" data-icon="menu">menu</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A breathtaking wide-angle landscape of the Kyrgyz Tian Shan mountains at sunset. Majestic snow-capped peaks are reflected in the crystal-clear, mirror-like surface of an alpine lake. The lighting is dramatic and cinematic, with golden hour hues of amber and violet painting the sky. The atmosphere is serene, high-end, and evokes a sense of epic luxury and natural wonder." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxhUblAUsqCOESDlvHd8szDcLAo6sYkpDq3sXtdLhOQEl2xJuvN0YH07ityKqDAqipgPml1yaU0SM_aODs_ArFchzXd-vxMakF25-SnbycQz6cZIZGcOL3qlhzYFzBPhOFK60JJ_HF7D6l6NDaORxFfEDyeorcpmMh61_CX4CgDeWyYXDYA3EzvIc4j28hlfAeLblJb-_AK7C8WGWnQ9clg8IJogj1PxxX7H_bxF_31n60orbMSPXTrGtW8JttpiABNE9hWA8nmNk"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-md tracking-tight text-white drop-shadow-2xl">
+                    ОТКРОЙ КЫРГЫЗСТАН
+                </h1>
+<p class="font-body-lg text-body-lg max-w-2xl mx-auto mb-lg text-on-surface-variant/90">
+                    Путешествие в сердце Тянь-Шаня. Элитные экспедиции к ледниковым озерам и нетронутым вершинам.
+                </p>
+<div class="flex flex-col md:flex-row gap-md justify-center items-center">
+<button class="bg-secondary text-on-secondary-container px-lg py-md rounded-xl font-label-sm text-label-sm shadow-[0_0_15px_rgba(123,208,255,0.4)] hover:scale-105 transition-transform duration-300 flex items-center gap-xs">
+                        ЗАБРОНИРОВАТЬ ТУР <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="glass-surface px-lg py-md rounded-xl font-label-sm text-label-sm border border-white/20 hover:bg-white/10 transition-all duration-300">
+                        СМОТРЕТЬ ВИДЕО
+                    </button>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-xs opacity-60">
+<span class="font-label-sm text-[10px] tracking-widest">SCROLL</span>
+<div class="w-[1px] h-12 bg-gradient-to-b from-secondary to-transparent"></div>
+</div>
+</section>
+<!-- Search & Filter Bar -->
+<section class="max-w-[1280px] mx-auto -mt-16 relative z-30 px-margin-mobile md:px-margin-desktop">
+<div class="glass-surface specular-edge p-md md:p-lg rounded-2xl grid grid-cols-1 md:grid-cols-4 gap-md items-end">
+<div class="space-y-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase">Направление</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="location_on">location_on</span>
+<input class="w-full bg-surface-container-high border-none rounded-xl pl-12 py-md focus:ring-2 focus:ring-secondary text-body-md" placeholder="Куда вы хотите поехать?" type="text"/>
+</div>
+</div>
+<div class="space-y-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase">Тип тура</label>
+<select class="w-full bg-surface-container-high border-none rounded-xl py-md focus:ring-2 focus:ring-secondary text-body-md">
+<option>Все категории</option>
+<option>Приключения</option>
+<option>Релакс</option>
+<option>Культура</option>
+</select>
+</div>
+<div class="space-y-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase">Бюджет</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="payments">payments</span>
+<input class="w-full bg-surface-container-high border-none rounded-xl pl-12 py-md focus:ring-2 focus:ring-secondary text-body-md" placeholder="Макс. цена ($)" type="number"/>
+</div>
+</div>
+<button class="bg-secondary text-on-secondary-container h-[56px] rounded-xl font-label-sm text-label-sm hover:scale-[1.02] transition-all flex items-center justify-center gap-xs">
+<span class="material-symbols-outlined" data-icon="search">search</span> ПОИСК
+                </button>
+</div>
+</section>
+<!-- Popular Places Bento Grid -->
+<section class="pt-xl pb-xl px-margin-mobile md:px-margin-desktop max-w-[1280px] mx-auto" id="destinations">
+<div class="flex flex-col md:flex-row justify-between items-end mb-lg gap-md">
+<div class="max-w-xl">
+<span class="text-secondary font-label-sm tracking-widest uppercase mb-xs block">Популярные локации</span>
+<h2 class="font-display-lg text-headline-md md:text-display-lg-mobile text-white">ЖЕМЧУЖИНЫ КЫРГЫЗСТАНА</h2>
+</div>
+<button class="text-secondary font-label-sm hover:underline flex items-center gap-xs">ВСЕ ТУРЫ <span class="material-symbols-outlined" data-icon="open_in_new">open_in_new</span></button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Card 1: Иссык-Куль (Large) -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-3xl h-[450px] shadow-2xl transition-all duration-500 hover:scale-[1.01]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A wide panoramic view of Lake Issyk-Kul in Kyrgyzstan, showcasing its vast turquoise waters surrounded by the snow-capped Ala-Too mountain range. The lighting is bright and airy, reflecting a luxury resort atmosphere with soft ripples on the water. The composition is clean and premium, highlighting the grand scale of the alpine lake." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-3sUoYCUOYuihVPU8pQUkWlw5MyAEqdHAJbmU8vprc8ns4jMcrU_zBOF7zqXCZ8tnUv8yP8EFOhubHX2j0Pdc1IwnmHC55WrJvVWNWuF8-orEV21my3V4guCg7R1D6TJpoB3FAN2SqMBiCkzANV2hUpGPX5MJDenR4Ve5dneWq_0U5jQ5VEsNjBkv_BKfIR1Zl33VcyiMy7yyek1YfHy02hwXuiweVYtl5P9h73M8zqgV7d10n6U2p6n_u1EgoryDJDexTv2suhw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 p-lg w-full flex justify-between items-end">
+<div class="space-y-xs">
+<div class="flex items-center gap-xs text-secondary mb-xs">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm">4.9</span>
+</div>
+<h3 class="font-headline-md text-white">Иссык-Куль</h3>
+<p class="text-on-surface-variant font-body-md max-w-sm">Незамерзающее «Сердце Тянь-Шаня», второе по величине высокогорное озеро мира.</p>
+</div>
+<div class="text-right">
+<p class="font-label-sm text-on-surface-variant">ОТ</p>
+<p class="font-headline-md text-secondary">$1,200</p>
+</div>
+</div>
+</div>
+<!-- Card 2: Сон-Куль -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-3xl h-[450px] shadow-2xl transition-all duration-500 hover:scale-[1.01]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="An intimate view of the Song-Kul lake plateau, featuring traditional white Kyrgyz yurts dotting the lush green shoreline under a twilight sky. The scene is illuminated by soft, natural evening light, emphasizing the serene and nomadic luxury lifestyle. The background shows rolling mountain silhouettes against a deep indigo sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqKS0ouBTusex3Ker49DAYtrfmD0-79-FPwYG3h7t-dnedgTEm31KA9T6vE18fUhfqFNFDvxQj_1X3ABKIw0M0RG2HX9mVZlTmKQ2e3-O6fLGykt4sTBiIkPpSi1QITssKM16d3EWprrJaicKuEsJC_7IQoWCcFQF3Dfq9qvSKvG7czJJ1xsEe6lgYZpW8uSYn81_4W854XXmRSwU0R78JruH74helUZci9DmvS5Nf9XNJL5oPeRIR4DSZUSLq4XaVhFkgvZqpnaE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 p-lg w-full">
+<div class="flex items-center gap-xs text-secondary mb-xs">
+<span class="material-symbols-outlined text-[18px]" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm">4.8</span>
+</div>
+<h3 class="font-headline-md text-white">Сон-Куль</h3>
+<p class="font-headline-md text-secondary">$850</p>
+</div>
+</div>
+<!-- Card 3: Ала-Арча -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-3xl h-[350px] shadow-2xl transition-all duration-500 hover:scale-[1.01]">
+<img class="w-full h-full object-cover" data-alt="A dramatic vertical shot of the Ala Archa National Park near Bishkek, featuring jagged granite peaks and lush pine forests. A light dusting of snow covers the high ridges, creating a high-contrast aesthetic. The mood is adventurous and crisp, with cold, bright mountain air visualized through high-fidelity textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUFqp2hMkhfe6Sy9HV-P-xJYk3x9HfTWovKCDvAMPD3kCK_mR35WxkNXqwUsP0tek9jhP8MPFTcg26mlZCGvj_tdx2m08oguB2nD2GlZuPqQt9hI1tY8t-EhokCKB9olEnwfF4iPnl75UwSKc5dz57lyqNGitTnG6-68npZh-BJaN4Hi-MYk_8jZ7f8YaU7Fdp2JiDnu5bTpuQi0FFE7svlC2EEAu2TmJax0T2Rgfadec7lvEgHDwNr5qGQ8_E58AfmSGd7YUYuYw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent"></div>
+<div class="absolute bottom-0 p-md">
+<h3 class="font-headline-md text-white">Ала-Арча</h3>
+<p class="font-label-sm text-secondary">$450</p>
+</div>
+</div>
+<!-- Card 4: Кель-Суу -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-3xl h-[350px] shadow-2xl transition-all duration-500 hover:scale-[1.01]">
+<img class="w-full h-full object-cover" data-alt="The mystical emerald-green waters of Kel-Suu lake nestled between sheer vertical rock cliffs in the At-Bashi district. The composition focuses on the dramatic geometry of the canyon and the stillness of the water. The lighting is moody and ethereal, emphasizing the remote and hidden nature of this high-altitude destination." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd6glm0DfqRo-Sy7NDCcXUC1JQGuf4iDkgXJPuilbO688LOz-oMrXJnfXEbHWZgAaC8XGE5c5MOEOIzMUkQfHDBjy2K3LoveqTRsMp6uub4sHirE3063s7v-GlAubCm2FBCOv8UsLq8c2i2HrMeeFNcDvFNl5uwjHEg5IkWY7J3Xu2DuFh27p5WLjyOTgzTiNuj7MD_6KJKG413pp87aAM5gmP_4tLuw3VuIeR-4DaX6BRh6HJk8N9My1ZpaQi5PU8dfjx2ljwGgk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent"></div>
+<div class="absolute bottom-0 p-md">
+<h3 class="font-headline-md text-white">Кель-Суу</h3>
+<p class="font-label-sm text-secondary">$1,800</p>
+</div>
+</div>
+<!-- Card 5: Джети-Огуз -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-3xl h-[350px] shadow-2xl transition-all duration-500 hover:scale-[1.01]">
+<img class="w-full h-full object-cover" data-alt="The famous Seven Bulls red sandstone rock formations of Jeti-Oguz valley. The vivid red of the rocks contrasts sharply with the deep green of the surrounding spruce forests and the brilliant blue of the sky. The sunlight is warm and directional, highlighting the unique geological textures of the cliffs." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEoqqEpunp8oAZ9aH7YGe_qFpl09PVXaOeo53exExWm5SHEFcyQO7JwcjERbXc1vf8TxQcPNeOhOElfKT9_AWWyv3Hkz3A1CFGdYg4SptAcpyxfZDnei1ALFs4zYloENroYtH5XVlBGcwc5qS77gqhT2UpLom6sdR7tt6HNMB14X9_W4pWH53jwb_x9-cIiked53w2QPYlZOUypJNdfb9iBWBwOtAF5H7B5V26yRDlwC4YWPCIxLuAsqh5IV-WGQYCDfAlUcb-gOs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent"></div>
+<div class="absolute bottom-0 p-md">
+<h3 class="font-headline-md text-white">Джети-Огуз</h3>
+<p class="font-label-sm text-secondary">$600</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Itinerary Timeline -->
+<section class="bg-surface-container-lowest py-xl" id="itineraries">
+<div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-xl items-start">
+<div>
+<span class="text-secondary font-label-sm tracking-widest uppercase mb-xs block">Пример программы</span>
+<h2 class="font-display-lg text-headline-md md:text-display-lg-mobile text-white mb-lg">ЭКСПЕДИЦИЯ «НЕБЕСНЫЕ ГОРЫ» (10 ДНЕЙ)</h2>
+<p class="text-on-surface-variant text-body-lg mb-lg">Погрузитесь в аутентичную культуру кочевников с максимальным комфортом. Мы продумали каждую деталь вашего приключения.</p>
+<button class="bg-white/5 border border-white/10 px-lg py-md rounded-xl hover:bg-white/10 transition-all font-label-sm">СКАЧАТЬ PDF КАТАЛОГ</button>
+</div>
+<div class="space-y-md relative">
+<!-- Timeline Line -->
+<div class="absolute left-[20px] top-4 bottom-4 w-[2px] bg-secondary opacity-30"></div>
+<!-- Day 1 -->
+<div class="relative pl-lg group">
+<div class="absolute left-0 top-1 w-[40px] h-[40px] glass-surface rounded-full flex items-center justify-center border border-secondary shadow-[0_0_10px_rgba(123,208,255,0.3)] group-hover:scale-110 transition-transform">
+<span class="text-secondary font-bold text-label-sm">01</span>
+</div>
+<div class="glass-surface p-md rounded-2xl specular-edge">
+<h4 class="font-headline-md text-white mb-xs">Прибытие в Бишкек</h4>
+<p class="text-on-surface-variant font-body-md text-sm">Встреча в VIP-зале аэропорта Манас, трансфер в отель 5* и приветственный ужин с национальной кухней.</p>
+</div>
+</div>
+<!-- Day 2-3 -->
+<div class="relative pl-lg group">
+<div class="absolute left-0 top-1 w-[40px] h-[40px] glass-surface rounded-full flex items-center justify-center border border-secondary/50 group-hover:scale-110 transition-transform">
+<span class="text-secondary font-bold text-label-sm">02</span>
+</div>
+<div class="glass-surface p-md rounded-2xl specular-edge">
+<h4 class="font-headline-md text-white mb-xs">Легенды Иссык-Куля</h4>
+<p class="text-on-surface-variant font-body-md text-sm">Переезд к озеру, прогулка на яхте в лучах заката и отдых в премиальном юрточном лагере на южном берегу.</p>
+</div>
+</div>
+<!-- Day 4-5 -->
+<div class="relative pl-lg group">
+<div class="absolute left-0 top-1 w-[40px] h-[40px] glass-surface rounded-full flex items-center justify-center border border-secondary/50 group-hover:scale-110 transition-transform">
+<span class="text-secondary font-bold text-label-sm">04</span>
+</div>
+<div class="glass-surface p-md rounded-2xl specular-edge">
+<h4 class="font-headline-md text-white mb-xs">Высокогорье Сон-Куля</h4>
+<p class="text-on-surface-variant font-body-md text-sm">Конная прогулка по джайлоо, дегустация кумыса и наблюдение за Млечным путем в телескоп.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-xl overflow-hidden px-margin-mobile">
+<div class="text-center mb-xl">
+<h2 class="font-display-lg text-headline-md md:text-display-lg-mobile text-white">ОТЗЫВЫ ПУТЕШЕСТВЕННИКОВ</h2>
+</div>
+<div class="flex gap-md overflow-x-auto pb-md no-scrollbar">
+<div class="min-w-[320px] md:min-w-[450px] glass-surface p-lg rounded-3xl specular-edge">
+<div class="flex items-center gap-md mb-md">
+<img class="w-16 h-16 rounded-full object-cover border-2 border-secondary" data-alt="A portrait of a sophisticated, middle-aged traveler with a warm smile, set against a blurred background of a modern luxury lounge. The lighting is soft and flattering, typical of high-end photography. The style is clean and professional, conveying trust and premium experiences." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBed55dLY5Z3VaSPzeNDI2aUuhDfI6bAOKSetATKISxr0WLA2-_izCWZFDfRNiIsmutp7q-qy9PFJWL8HGthoX9RIzP7omvC0a8SzJb2NNpbCRutWeJyosFuGP8BK6O69aPUZfYJM0uPNjp76TV7dviRg-pJJO04bNcf9jJaOaCWmvQBTeMEJurHf7avh_d1vxezRBoQo_vCR9VBRfZ4_pK4AQqCb8Rewoc9ej28uqTxwJ_T2laLNtTrXlFG63AcuZFYeWi1GyIlFU"/>
+<div>
+<h5 class="text-white font-headline-md text-sm">Александр Марков</h5>
+<p class="text-on-surface-variant text-label-sm">CEO, Tech Innovations</p>
+</div>
+</div>
+<p class="text-on-surface-variant italic font-body-md">"Кыргызстан поразил своей первозданной красотой. Организация ALA-TOO была безупречной: от вертолетного тура до сервировки ужина в горах. Вернемся обязательно!"</p>
+<div class="flex text-secondary mt-md">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<div class="min-w-[320px] md:min-w-[450px] glass-surface p-lg rounded-3xl specular-edge">
+<div class="flex items-center gap-md mb-md">
+<img class="w-16 h-16 rounded-full object-cover border-2 border-secondary" data-alt="A close-up portrait of a stylish woman in outdoor luxury gear, laughing against a background of mountain peaks. The lighting is bright morning sun, creating a vibrant and energetic feel. The photo has a high-end travel magazine aesthetic with rich colors and sharp details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD88zRBkILDDT2YGDDt8KVl9_61KQZO0AmVhIY7TUcjFiJZ8IsrlyA3hBOXulkTxdOxV-MaI2We0iDlYcru4hFIYftg4Q9NONo7HGukFi_De9Nbg5lJdU1XKqBudr5ZZTZmNT2jlfwYW1yB2-n5P5hLX_p_IVIrchtA0U6GkA96pa5twsExTJ3TpOGs2Ug8LUzoYl_Mf-DD_JGM3cUcIEaqMYZ4c6u00HoPbsnEf2gJu_jidptIjS5inIAlBj7WY3_ruQSsRobVGZ8"/>
+<div>
+<h5 class="text-white font-headline-md text-sm">Elena Rodriguez</h5>
+<p class="text-on-surface-variant text-label-sm">Travel Blogger</p>
+</div>
+</div>
+<p class="text-on-surface-variant italic font-body-md">"Finding Kel-Suu lake was a dream. The glamping tents were warmer and more comfortable than many hotels. The guides treated us like royalty."</p>
+<div class="flex text-secondary mt-md">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Accordion -->
+<section class="max-w-[800px] mx-auto py-xl px-margin-mobile">
+<h2 class="font-display-lg text-headline-md text-center mb-xl text-white uppercase">ЧАСТО ЗАДАВАЕМЫЕ ВОПРОСЫ</h2>
+<div class="space-y-sm">
+<details class="group glass-surface rounded-2xl specular-edge">
+<summary class="flex justify-between items-center p-md cursor-pointer list-none">
+<span class="font-headline-md text-sm text-white">Когда лучше всего посещать Кыргызстан?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="px-md pb-md text-on-surface-variant font-body-md">
+                        Идеальное время — с середины июня по сентябрь, когда открыты все горные перевалы и погода на высокогорье наиболее стабильна.
+                    </div>
+</details>
+<details class="group glass-surface rounded-2xl specular-edge">
+<summary class="flex justify-between items-center p-md cursor-pointer list-none">
+<span class="font-headline-md text-sm text-white">Нужна ли виза?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="px-md pb-md text-on-surface-variant font-body-md">
+                        Кыргызстан имеет безвизовый режим для граждан более чем 60 стран, включая большинство стран ЕС, США и СНГ.
+                    </div>
+</details>
+<details class="group glass-surface rounded-2xl specular-edge">
+<summary class="flex justify-between items-center p-md cursor-pointer list-none">
+<span class="font-headline-md text-sm text-white">Насколько безопасно путешествие?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="px-md pb-md text-on-surface-variant font-body-md">
+                        Мы обеспечиваем полное сопровождение, спутниковую связь и квалифицированных гидов на протяжении всего маршрута.
+                    </div>
+</details>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-white/5 pt-xl pb-md px-margin-mobile md:px-margin-desktop">
+<div class="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter mb-xl">
+<div class="space-y-md">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary text-headline-md" data-icon="mountain_flag">mountain_flag</span>
+<span class="font-display-lg text-headline-md text-secondary uppercase">ALA-TOO</span>
+</div>
+<p class="text-on-surface-variant text-body-md">Ваш проводник в мир девственной природы Центральной Азии. Создаем воспоминания, которые останутся с вами навсегда.</p>
+<div class="flex gap-md">
+<a class="w-10 h-10 rounded-full glass-surface flex items-center justify-center hover:text-secondary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="public">public</span></a>
+<a class="w-10 h-10 rounded-full glass-surface flex items-center justify-center hover:text-secondary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="mail">mail</span></a>
+<a class="w-10 h-10 rounded-full glass-surface flex items-center justify-center hover:text-secondary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="phone">phone</span></a>
+</div>
+</div>
+<div>
+<h6 class="text-white font-headline-md text-sm mb-md uppercase">Навигация</h6>
+<ul class="space-y-sm">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Destinations</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Itineraries</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Luxury Stays</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Adventure Guides</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-white font-headline-md text-sm mb-md uppercase">Поддержка</h6>
+<ul class="space-y-sm">
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Sustainability</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Contact</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">FAQ</a></li>
+</ul>
+</div>
+<div class="relative group cursor-pointer overflow-hidden rounded-2xl glass-surface specular-edge p-base h-48">
+<div class="absolute inset-0 opacity-40 bg-secondary/10 group-hover:opacity-60 transition-opacity"></div>
+<!-- SVG Placeholder for Kyrgyzstan Map -->
+<div class="relative z-10 w-full h-full flex flex-col items-center justify-center text-center p-md">
+<span class="material-symbols-outlined text-secondary mb-xs" data-icon="map">map</span>
+<span class="font-label-sm text-secondary uppercase tracking-widest">Interactive Map</span>
+<p class="text-[10px] text-on-surface-variant mt-xs">Explore Kyrgyzstan's Geography</p>
+</div>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto pt-md border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-md">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">© 2024 ALA-TOO TRAVEL. EXPLORE THE CELESTIAL MOUNTAINS.</p>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="verified">verified</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Certified Expedition Leader</span>
+</div>
+</div>
+</footer>
+<!-- FAB for quick contact -->
+<button class="fixed bottom-8 right-8 w-16 h-16 bg-secondary text-on-secondary rounded-full shadow-[0_0_20px_rgba(123,208,255,0.5)] hover:scale-110 active:scale-95 transition-all z-50 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</button>
+<script>
+        // Smooth scroll for anchors
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple Favorites System Simulation (Logic check)
+        const favorites = JSON.parse(localStorage.getItem('ala_too_favs')) || [];
+        console.log('Favorites initialized:', favorites);
+    </script>
+</body></html>
